@@ -187,10 +187,10 @@
       background: transparent;
       color: rgba(255, 255, 255, 0.85);
       font-family: var(--font-sans);
-      font-size: 0.8125rem;
+      font-size: 0.75rem;
       font-weight: 600;
       line-height: 1;
-      padding: 6px 10px;
+      padding: 6px 8px;
       border-radius: 999px;
       cursor: pointer;
       transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out);
@@ -214,11 +214,20 @@
       .wip-topbar {
         padding: 10px 16px;
       }
+      .site-header {
+        gap: 10px;
+      }
+      .brand-mark {
+        font-size: 1.4rem;
+      }
       .site-nav {
-        gap: 12px;
+        gap: 10px;
       }
       .site-nav .nav-hide-mobile {
         display: none;
+      }
+      .lang-btn {
+        padding: 5px 7px;
       }
     }
 
@@ -756,9 +765,11 @@
         <a href="#il-giorno" data-i18n="navDay">Il giorno</a>
         <a href="#in-arrivo" class="nav-hide-mobile" data-i18n="navSoon">Cosa arriverà</a>
         <a href="https://gigifumagalli.github.io/elena-e-gigi/" target="_blank" rel="noopener" class="nav-hide-mobile" data-std-link>Save the Date</a>
-        <div class="lang-switch" role="group" aria-label="Lingua / Language">
+        <div class="lang-switch" role="group" aria-label="Lingua / Language / Langue / Sprache">
           <button type="button" class="lang-btn is-active" data-lang-btn="it" aria-pressed="true">IT</button>
           <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="fr" aria-pressed="false">FR</button>
+          <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">DE</button>
         </div>
       </nav>
     </header>
@@ -995,7 +1006,7 @@
       },
       en: {
         pageTitle: 'Elena & Gigi | Saturday, August 28, 2027',
-        topbar: '<strong>Website in progress:</strong> we are still finalizing all the wedding details. Bookmark this link and check back soon!',
+        topbar: '<strong>Website in progress:</strong> we\'re still putting together all the wedding details. Bookmark this page and check back soon!',
         navDay: 'The day',
         navSoon: 'Coming soon',
         heroCopy: 'Saturday, August 28, 2027 · Rocca Canavese & Barbania (Turin, Italy). Our wedding website is currently in the works.',
@@ -1005,55 +1016,144 @@
         cdSecs: 'Seconds',
         heroCta: 'Fill out the Save the Date',
         wipHeading: 'Our wedding website is in progress',
-        wipHighlight: 'Work in progress · This address will always stay the same.',
-        wipBody: 'If you scanned our QR code to get here, you are in the right place. We are still working on all the details of our celebration and will keep updating this page as we get closer to Saturday, August 28, 2027.',
-        venuesHeading: 'What is already set for our day',
-        venuesLead: 'Final timings and full directions will follow soon, while the date and both venues in the Canavese area near Turin are already confirmed.',
+        wipHighlight: 'Work in progress · This link will stay the same.',
+        wipBody: 'If you scanned our QR code to get here, you\'re in the right place. We\'re still planning all the details of our celebration and will keep updating this page as we get closer to Saturday, August 28, 2027.',
+        venuesHeading: 'What\'s already set for our big day',
+        venuesLead: 'Final times and full directions will follow later, but the date and both venues in the Canavese area near Turin are already set.',
         ceremonyName: 'Church of Rocca Canavese',
         ceremonyTime: 'Saturday, August 28, 2027 · Ceremony at 4:00 PM',
-        ceremonyDetail: 'Rocca Canavese (Turin, Italy). We recommend arriving about 15 minutes early to park comfortably.',
-        receptionTime: 'Reception · approximately from 5:30 PM',
-        receptionDetail: 'Barbania (Turin, Italy), about a 10-minute drive from the church. We will continue with aperitivo, dinner, and dancing.',
+        ceremonyDetail: 'Rocca Canavese (Turin, Italy). We recommend arriving about 15 minutes early so you have plenty of time to park.',
+        receptionTime: 'Reception · from around 5:30 PM',
+        receptionDetail: 'Barbania (Turin, Italy), about a 10-minute drive from the church. That\'s where we\'ll celebrate with aperitivo, dinner, and dancing.',
         openMaps: 'Open in Google Maps',
-        saveCalendar: 'Save the date to calendar',
-        roadmapHeading: 'What you will soon find here',
-        roadmapLead: 'Check back over the coming months: we will add all the practical details so you can enjoy the day stress-free.',
+        saveCalendar: 'Save the date to your calendar',
+        roadmapHeading: 'What you\'ll find here soon',
+        roadmapLead: 'Check back over the coming months: we\'ll add all the practical details so you can enjoy the day stress-free.',
         rm1Title: 'Schedule of the day',
-        rm1Desc: 'Exact timings from the ceremony through evening dancing, with every key moment.',
+        rm1Desc: 'Exact times for every key moment, from the ceremony to evening dancing.',
         rm2Title: 'Directions and parking',
         rm2Desc: 'Driving directions, parking near the church and reception venue, and travel info from Turin.',
         rm3Title: 'Final RSVP and menu',
-        rm3Desc: 'Final attendance confirmation, dietary requirements, allergies, and children details.',
+        rm3Desc: 'Where you\'ll confirm your final RSVP, dietary needs, allergies, and details for children.',
         rm4Title: 'Honeymoon',
-        rm4Desc: 'A glimpse into the honeymoon we are dreaming of and details for anyone wishing to contribute.',
+        rm4Desc: 'A glimpse of the honeymoon we\'re dreaming of and details for anyone wishing to contribute.',
         rm5Title: 'FAQs and helpful tips',
         rm5Desc: 'Useful contacts and everything you need to know.',
         rsvpHeading: 'Haven\'t filled out the Save the Date yet?',
-        rsvpP1: 'While we prepare the full website, it would help us so much to get an early heads-up on whether you expect to join us, along with any dietary needs or travel plans.',
-        rsvpP2: 'Just one form per couple or household, it takes less than two minutes.',
+        rsvpP1: 'While we prepare the full website, it would help us so much to get an early heads-up on whether you plan to join us, along with any dietary needs or travel plans.',
+        rsvpP2: 'Just one form per couple or household. It takes less than two minutes.',
         rsvpCta: 'Go to the Save the Date form',
-        footerMeta: 'Saturday, August 28, 2027 · Rocca Canavese & Barbania (Turin, Italy). Website in progress, updated along the way to the big day.',
-        icsSummary: 'Elena & Gigi Wedding',
-        icsDesc: 'Ceremony at 4:00 PM at the Church of Rocca Canavese (Turin, Italy). Reception from approximately 5:30 PM at Cascina Margherita, Barbania (Turin, Italy).',
+        footerMeta: 'Saturday, August 28, 2027 · Rocca Canavese & Barbania (Turin, Italy). Website in progress, updated regularly as the big day approaches.',
+        icsSummary: 'Elena & Gigi\'s Wedding',
+        icsDesc: 'Ceremony at 4:00 PM at the Church of Rocca Canavese (Turin, Italy). Reception from around 5:30 PM at Cascina Margherita, Barbania (Turin, Italy).',
         icsFile: 'Elena-and-Gigi-Wedding-August-28-2027.ics'
+      },
+      fr: {
+        pageTitle: 'Elena & Gigi | Samedi 28 août 2027',
+        topbar: '<strong>Site en préparation :</strong> nous préparons encore tous les détails du mariage. Enregistrez ce lien et revenez vite nous voir !',
+        navDay: 'Le grand jour',
+        navSoon: 'Bientôt en ligne',
+        heroCopy: 'Samedi 28 août 2027 · Rocca Canavese et Barbania (Turin, Italie). Le site de notre mariage est en préparation.',
+        cdDays: 'Jours',
+        cdHours: 'Heures',
+        cdMins: 'Minutes',
+        cdSecs: 'Secondes',
+        heroCta: 'Remplir le Save the Date',
+        wipHeading: 'Le site de notre mariage est en préparation',
+        wipHighlight: 'En cours de création · Cette adresse restera toujours la même.',
+        wipBody: 'Si vous avez scanné notre QR code pour arriver ici, vous êtes exactement au bon endroit. Nous préparons encore tous les détails de la journée et nous mettrons cette page à jour au fil des mois, jusqu\'au samedi 28 août 2027.',
+        venuesHeading: 'Ce qui est déjà confirmé pour notre grand jour',
+        venuesLead: 'Les horaires définitifs et toutes les indications suivront prochainement, mais la date et les deux lieux qui nous accueilleront dans le Canavese sont déjà fixés.',
+        ceremonyName: 'Église de Rocca Canavese',
+        ceremonyTime: 'Samedi 28 août 2027 · Cérémonie à 16h00',
+        ceremonyDetail: 'Rocca Canavese (Turin, Italie). Nous vous conseillons d\'arriver un quart d\'heure en avance pour vous garer tranquillement.',
+        receptionTime: 'Réception · à partir de 17h30 environ',
+        receptionDetail: 'Barbania (Turin, Italie), à environ dix minutes en voiture de l\'église. Nous y poursuivrons avec l\'apéritif, le dîner et la fête.',
+        openMaps: 'Ouvrir dans Google Maps',
+        saveCalendar: 'Ajouter au calendrier',
+        roadmapHeading: 'Ce que vous trouverez bientôt sur ce site',
+        roadmapLead: 'Revenez consulter cette page dans les prochains mois : nous ajouterons toutes les informations pratiques pour profiter de la journée l\'esprit léger.',
+        rm1Title: 'Programme de la journée',
+        rm1Desc: 'Les horaires précis, de la cérémonie jusqu\'à la soirée dansante, avec tous les moments clés.',
+        rm2Title: 'Accès et parkings',
+        rm2Desc: 'Itinéraires, parkings près de l\'église et du lieu de réception, ainsi que les liaisons depuis Turin.',
+        rm3Title: 'Confirmation définitive et menu',
+        rm3Desc: 'L\'espace pour confirmer définitivement votre présence, préciser vos régimes alimentaires ou allergies et nous indiquer les enfants.',
+        rm4Title: 'Voyage de noces',
+        rm4Desc: 'Un petit aperçu du voyage dont nous rêvons et les informations pour celles et ceux qui souhaitent y participer.',
+        rm5Title: 'Questions fréquentes et conseils',
+        rm5Desc: 'Contacts utiles et tout ce qu\'il faut savoir.',
+        rsvpHeading: 'Vous n\'avez pas encore rempli le Save the Date ?',
+        rsvpP1: 'Pendant que nous préparons le site complet, vous nous aideriez énormément en nous donnant une première indication sur votre présence, vos éventuelles allergies ou régimes alimentaires et vos déplacements.',
+        rsvpP2: 'Un seul formulaire suffit par couple ou par famille : cela prend moins de deux minutes.',
+        rsvpCta: 'Accéder au Save the Date',
+        footerMeta: 'Samedi 28 août 2027 · Rocca Canavese & Barbania (Turin, Italie). Site en cours de création, mis à jour au fil des mois jusqu\'au grand jour.',
+        icsSummary: 'Mariage d\'Elena & Gigi',
+        icsDesc: 'Cérémonie à 16h00 à l\'église de Rocca Canavese (Turin, Italie). Réception à partir de 17h30 environ à la Cascina Margherita, Barbania (Turin, Italie).',
+        icsFile: 'Mariage-Elena-et-Gigi-28-Aout-2027.ics'
+      },
+      de: {
+        pageTitle: 'Elena & Gigi | Samstag, 28. August 2027',
+        topbar: '<strong>Website in Vorbereitung:</strong> Wir planen noch alle Details unserer Hochzeit. Speichert euch diesen Link und schaut bald wieder vorbei!',
+        navDay: 'Der Tag',
+        navSoon: 'Bald online',
+        heroCopy: 'Samstag, 28. August 2027 · Rocca Canavese und Barbania (Turin, Italien). Unsere Hochzeitswebsite ist gerade in Arbeit.',
+        cdDays: 'Tage',
+        cdHours: 'Stunden',
+        cdMins: 'Minuten',
+        cdSecs: 'Sekunden',
+        heroCta: 'Save the Date ausfüllen',
+        wipHeading: 'Unsere Hochzeitswebsite ist in Vorbereitung',
+        wipHighlight: 'In Arbeit · Diese Adresse bleibt dauerhaft gleich.',
+        wipBody: 'Wenn ihr über unseren QR-Code hier gelandet seid, seid ihr genau richtig. Wir planen noch viele Details des Tages und aktualisieren diese Seite Schritt für Schritt bis Samstag, 28. August 2027.',
+        venuesHeading: 'Was für unseren Tag schon feststeht',
+        venuesLead: 'Die genauen Uhrzeiten und alle Wegbeschreibungen folgen noch, aber das Datum und die beiden Orte im Canavese nahe Turin stehen bereits fest.',
+        ceremonyName: 'Kirche von Rocca Canavese',
+        ceremonyTime: 'Samstag, 28. August 2027 · Trauung um 16:00 Uhr',
+        ceremonyDetail: 'Rocca Canavese (Turin, Italien). Kommt am besten etwa 15 Minuten früher, damit ihr ganz entspannt parken könnt.',
+        receptionTime: 'Empfang & Feier · voraussichtlich ab 17:30 Uhr',
+        receptionDetail: 'Barbania (Turin, Italien), etwa zehn Autominuten von der Kirche entfernt. Dort feiern wir weiter mit Aperitivo, Abendessen und Musik.',
+        openMaps: 'In Google Maps öffnen',
+        saveCalendar: 'Datum im Kalender speichern',
+        roadmapHeading: 'Was ihr bald auf dieser Seite findet',
+        roadmapLead: 'Schaut in den nächsten Monaten immer wieder vorbei: Wir ergänzen alle praktischen Infos, damit ihr den Tag ganz entspannt genießen könnt.',
+        rm1Title: 'Tagesablauf',
+        rm1Desc: 'Genaue Uhrzeiten von der Trauung bis zur Party am Abend mit allen wichtigen Programmpunkten.',
+        rm2Title: 'Anfahrt und Parken',
+        rm2Desc: 'Wegbeschreibungen, Parkmöglichkeiten bei der Kirche und der Cascina sowie Verbindungen ab Turin.',
+        rm3Title: 'Endgültige Rückmeldung und Menü',
+        rm3Desc: 'Der Bereich für eure finale Zu- oder Absage, Unverträglichkeiten, Allergien und Angaben zu Kindern.',
+        rm4Title: 'Flitterwochen',
+        rm4Desc: 'Ein kleiner Einblick in unsere Traumreise und Infos für alle, die etwas dazu beitragen möchten.',
+        rm5Title: 'Häufige Fragen und Tipps',
+        rm5Desc: 'Nützliche Kontakte und alles, was ihr wissen müsst.',
+        rsvpHeading: 'Habt ihr das Save the Date schon ausgefüllt?',
+        rsvpP1: 'Während wir die vollständige Website vorbereiten, würdet ihr uns sehr helfen mit einer ersten Rückmeldung zu eurer Teilnahme sowie zu eventuellen Essenswünschen oder eurer Anreise.',
+        rsvpP2: 'Ein Formular pro Paar oder Familie reicht völlig aus. Das Ausfüllen dauert weniger als zwei Minuten.',
+        rsvpCta: 'Zum Save-the-Date-Formular',
+        footerMeta: 'Samstag, 28. August 2027 · Rocca Canavese & Barbania (Turin, Italien). Website in Arbeit, laufend aktualisiert bis zum großen Tag.',
+        icsSummary: 'Hochzeit Elena & Gigi',
+        icsDesc: 'Trauung um 16:00 Uhr in der Kirche von Rocca Canavese (Turin, Italien). Empfang und Feier voraussichtlich ab 17:30 Uhr in der Cascina Margherita, Barbania (Turin, Italien).',
+        icsFile: 'Hochzeit-Elena-und-Gigi-28-August-2027.ics'
       }
     };
 
+    const SUPPORTED_LANGS = ['it', 'en', 'fr', 'de'];
     let currentLang = 'it';
 
     function detectInitialLang() {
       const params = new URLSearchParams(window.location.search);
       const fromUrl = params.get('lang');
-      if (fromUrl === 'en' || fromUrl === 'it') return fromUrl;
+      if (SUPPORTED_LANGS.includes(fromUrl)) return fromUrl;
       try {
         const saved = localStorage.getItem('elenaGigiLang');
-        if (saved === 'en' || saved === 'it') return saved;
+        if (SUPPORTED_LANGS.includes(saved)) return saved;
       } catch (_) {}
       return 'it';
     }
 
     function applyLanguage(lang, updateUrl) {
-      currentLang = lang === 'en' ? 'en' : 'it';
+      currentLang = SUPPORTED_LANGS.includes(lang) ? lang : 'it';
       const dict = TRANSLATIONS[currentLang];
       document.documentElement.lang = currentLang;
       document.title = dict.pageTitle;
@@ -1069,7 +1169,7 @@
       });
 
       document.querySelectorAll('[data-std-link]').forEach((a) => {
-        a.href = currentLang === 'en' ? `${SAVE_THE_DATE_BASE}?lang=en` : SAVE_THE_DATE_BASE;
+        a.href = currentLang === 'it' ? SAVE_THE_DATE_BASE : `${SAVE_THE_DATE_BASE}?lang=${currentLang}`;
       });
 
       document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
@@ -1084,8 +1184,8 @@
 
       if (updateUrl && window.history && window.history.replaceState) {
         const url = new URL(window.location.href);
-        if (currentLang === 'en') url.searchParams.set('lang', 'en');
-        else url.searchParams.delete('lang');
+        if (currentLang === 'it') url.searchParams.delete('lang');
+        else url.searchParams.set('lang', currentLang);
         window.history.replaceState({}, '', url.toString());
       }
     }
