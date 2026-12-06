@@ -186,7 +186,7 @@
       width: 100%;
       min-height: 100dvh;
       display: flex;
-      align-items: flex-end;
+      align-items: flex-start;
       overflow: hidden;
       background-color: var(--bg-deep);
       color: #FFFFFF;
@@ -211,8 +211,8 @@
       inset: 0;
       z-index: 1;
       background:
-        linear-gradient(180deg, rgba(42, 24, 22, 0.42) 0%, rgba(42, 24, 22, 0.05) 28%, rgba(42, 24, 22, 0.16) 54%, rgba(36, 20, 19, 0.86) 100%),
-        linear-gradient(90deg, rgba(36, 20, 19, 0.66) 0%, rgba(36, 20, 19, 0.34) 46%, rgba(36, 20, 19, 0.02) 78%);
+        linear-gradient(180deg, rgba(36, 20, 19, 0.56) 0%, rgba(36, 20, 19, 0.22) 44%, rgba(36, 20, 19, 0.06) 74%, rgba(36, 20, 19, 0.44) 100%),
+        linear-gradient(90deg, rgba(36, 20, 19, 0.56) 0%, rgba(36, 20, 19, 0.24) 44%, rgba(36, 20, 19, 0.0) 74%);
       pointer-events: none;
     }
 
@@ -222,7 +222,7 @@
       width: 100%;
       max-width: var(--container);
       margin: 0 auto;
-      padding: 150px var(--gutter) clamp(38px, 6vh, 68px);
+      padding: clamp(134px, 15vh, 176px) var(--gutter) 56px;
     }
 
     .hero-content {
@@ -348,23 +348,23 @@
         align-items: stretch;
       }
       .hero-media img {
-        object-position: 74% 46%;
+        object-position: 74% 52%;
       }
       .hero-scrim {
         background:
           linear-gradient(180deg,
-            rgba(42, 24, 22, 0.56) 0%,
-            rgba(42, 24, 22, 0.24) 30%,
-            rgba(42, 24, 22, 0.02) 48%,
-            rgba(42, 24, 22, 0.10) 68%,
-            rgba(36, 20, 19, 0.90) 100%);
+            rgba(36, 20, 19, 0.64) 0%,
+            rgba(36, 20, 19, 0.38) 38%,
+            rgba(36, 20, 19, 0.04) 56%,
+            rgba(36, 20, 19, 0.10) 76%,
+            rgba(36, 20, 19, 0.78) 100%);
       }
       .hero-inner {
         flex: 1;
         min-height: 100dvh;
         display: flex;
         flex-direction: column;
-        padding: 152px var(--gutter) max(26px, env(safe-area-inset-bottom));
+        padding: 142px var(--gutter) max(26px, env(safe-area-inset-bottom));
       }
       .hero-content {
         flex: 1;
@@ -374,19 +374,19 @@
         max-width: 100%;
       }
       .hero-title {
-        font-size: clamp(3.1rem, 13vw, 4rem);
+        font-size: clamp(2.9rem, 12vw, 3.8rem);
       }
       .hero-copy {
         margin-top: 8px;
-        font-size: 0.96rem;
-        line-height: 1.42;
+        font-size: 0.94rem;
+        line-height: 1.4;
       }
       .hero-countdown {
-        margin-top: 0;
-        padding: 14px 0;
+        margin-top: 14px;
+        padding: 12px 0;
       }
       .hero-actions {
-        margin-top: 16px;
+        margin-top: 0;
       }
     }
 
@@ -730,9 +730,7 @@
             <p class="hero-copy">
               Sabato 28 agosto 2027 · Rocca Canavese e Barbania (TO). Il sito del nostro matrimonio è in preparazione.
             </p>
-          </div>
 
-          <div class="hero-bottom-group">
             <div class="hero-countdown" aria-label="Conto alla rovescia per sabato 28 agosto 2027 ore 16:00">
               <div class="hero-countdown-grid" id="countdown">
                 <div class="countdown-unit">
@@ -753,7 +751,9 @@
                 </div>
               </div>
             </div>
+          </div>
 
+          <div class="hero-bottom-group">
             <div class="hero-actions">
               <a class="btn-primary" href="https://gigifumagalli.github.io/elena-e-gigi/" target="_blank" rel="noopener">
                 Compila il Save the Date
