@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Elena &amp; Gigi | 28 Agosto 2028</title>
+  <meta name="description" content="Il sito del matrimonio di Elena e Gigi, lunedì 28 agosto 2028 tra Rocca Canavese e Barbania (TO). Lavori in corso: torna presto per tutti i dettagli." />
+  <meta property="og:title" content="Elena &amp; Gigi · 28 Agosto 2028" />
+  <meta property="og:description" content="Il sito del nostro matrimonio è in preparazione. Scopri le prime informazioni e salva la data!" />
+  <meta property="og:image" content="hero.jpg" />
+  <meta name="theme-color" content="#3D2422" />
+  <link rel="preload" as="image" href="hero.jpg" fetchpriority="high" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-page: #FAF6F0;
+      --bg-surface: #F2EAE0;
+      --bg-sage: #EDF1EB;
+      --bg-deep: #3D2422;
+      --ink-primary: #261C1B;
+      --ink-muted: #5C4C49;
+      --ink-inverse: #FAF6F0;
+      --ink-inverse-soft: rgba(250, 246, 240, 0.84);
+      --accent: #9C5343;
+      --accent-hover: #7F3F31;
+      --sage: #485E45;
+      --hairline: rgba(61, 36, 34, 0.14);
+      --hairline-light: rgba(250, 246, 240, 0.22);
+
+      --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+      /* Disciplina tipografica a 3 misure per tutto il corpo sotto la hero */
+      --text-heading: clamp(1.95rem, 3.2vw, 2.65rem);
+      --text-body: 1.0625rem;
+      --text-sm: 0.875rem;
+
+      --container: 1120px;
+      --gutter: clamp(20px, 4.5vw, 48px);
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      background-color: var(--bg-page);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      font-size: var(--text-body);
+      line-height: 1.65;
+      color: var(--ink-primary);
+      background-color: var(--bg-page);
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* =====================================================================
+       NAVIGAZIONE SINGOLA LINEA, BORDERLESS SULLA HERO
+       ===================================================================== */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      padding: 18px var(--gutter);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      color: #FFFFFF;
+      background-color: transparent;
+      border-bottom: 1px solid transparent;
+      transition: background-color 220ms var(--ease-out),
+                  color 220ms var(--ease-out),
+                  border-color 220ms var(--ease-out),
+                  padding 220ms var(--ease-out);
+    }
+
+    .site-header.scrolled {
+      background-color: rgba(250, 246, 240, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--ink-primary);
+      border-bottom-color: var(--hairline);
+      padding-top: 13px;
+      padding-bottom: 13px;
+    }
+
+    .brand-mark {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .brand-mark .amp {
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: var(--text-sm);
+      font-weight: 500;
+    }
+
+    .site-nav a {
+      text-decoration: none;
+      opacity: 0.9;
+      transition: opacity 160ms var(--ease-out), color 160ms var(--ease-out);
+      white-space: nowrap;
+    }
+
+    .site-nav a:hover {
+      opacity: 1;
+    }
+
+    .site-header.scrolled .site-nav a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 680px) {
+      .site-nav {
+        gap: 16px;
+      }
+      .site-nav .nav-hide-mobile {
+        display: none;
+      }
+    }
+
+    /* =====================================================================
+       HERO FULL-BLEED FOTOGRAFICA
+       ===================================================================== */
+    .hero {
+      position: relative;
+      width: 100%;
+      min-height: 100dvh;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      background-color: var(--bg-deep);
+      color: #FFFFFF;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 66% 36%;
+      transform: scale(1.01);
+    }
+
+    /* Sfumatura direzionale morbida: protegge la leggibilità del testo a sinistra/basso
+       lasciando limpidi i volti e il tramonto d'oro */
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(180deg, rgba(42, 24, 22, 0.36) 0%, rgba(42, 24, 22, 0.04) 26%, rgba(42, 24, 22, 0.12) 58%, rgba(36, 20, 19, 0.80) 100%),
+        linear-gradient(90deg, rgba(36, 20, 19, 0.62) 0%, rgba(36, 20, 19, 0.28) 44%, rgba(36, 20, 19, 0.02) 76%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 120px var(--gutter) clamp(44px, 7vh, 80px);
+    }
+
+    .hero-content {
+      max-width: 560px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(3.8rem, 8.6vw, 7.2rem);
+      font-weight: 500;
+      line-height: 0.94;
+      letter-spacing: -0.025em;
+      color: #FFFFFF;
+      text-shadow: 0 4px 28px rgba(24, 13, 12, 0.32);
+    }
+
+    .hero-title .amp {
+      font-style: italic;
+      font-weight: 400;
+      color: #F4DFC4;
+    }
+
+    .hero-copy {
+      margin-top: 20px;
+      font-size: var(--text-body);
+      line-height: 1.55;
+      color: rgba(255, 250, 244, 0.94);
+      max-width: 44ch;
+      text-shadow: 0 2px 14px rgba(24, 13, 12, 0.36);
+    }
+
+    .hero-actions {
+      margin-top: 28px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background-color: var(--bg-page);
+      color: var(--bg-deep);
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 180ms var(--ease-out),
+                  background-color 180ms var(--ease-out),
+                  color 180ms var(--ease-out);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      background-color: #FFFFFF;
+    }
+
+    .btn-solid {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background-color: var(--accent);
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 180ms var(--ease-out),
+                  background-color 180ms var(--ease-out);
+    }
+
+    .btn-solid:hover {
+      transform: translateY(-2px);
+      background-color: var(--accent-hover);
+    }
+
+    @media (max-width: 720px) {
+      .hero-media img {
+        object-position: 69% 30%;
+      }
+      .hero-scrim {
+        background:
+          linear-gradient(180deg, rgba(42, 24, 22, 0.42) 0%, rgba(42, 24, 22, 0.04) 24%, rgba(42, 24, 22, 0.08) 54%, rgba(36, 20, 19, 0.86) 100%);
+      }
+      .hero-inner {
+        padding-bottom: max(36px, env(safe-area-inset-bottom));
+      }
+    }
+
+    /* =====================================================================
+       SEZIONI EDITORIALI & STRUTTURA
+       ===================================================================== */
+    .section {
+      padding: clamp(68px, 9vw, 118px) var(--gutter);
+    }
+
+    .section-surface {
+      background-color: var(--bg-surface);
+    }
+
+    .section-sage {
+      background-color: var(--bg-sage);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: var(--text-heading);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+    }
+
+    p {
+      font-size: var(--text-body);
+      color: var(--ink-muted);
+      max-width: 62ch;
+    }
+
+    .lead-copy {
+      margin-top: 18px;
+    }
+
+    /* =====================================================================
+       SEZIONE WORK IN PROGRESS + COUNTDOWN
+       ===================================================================== */
+    .wip-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: clamp(32px, 6vw, 84px);
+      align-items: end;
+    }
+
+    .wip-note {
+      margin-top: 14px;
+      font-size: var(--text-sm);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .countdown-wrap {
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      padding: 28px 0;
+    }
+
+    .countdown-caption {
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+      margin-bottom: 16px;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .countdown-unit {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .countdown-num {
+      font-family: var(--font-serif);
+      font-size: var(--text-heading);
+      font-weight: 600;
+      line-height: 1;
+      color: var(--ink-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .countdown-label {
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+    }
+
+    @media (max-width: 820px) {
+      .wip-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* =====================================================================
+       SEZIONE LUOGHI E DATA (IL GIORNO)
+       ===================================================================== */
+    .venues-header {
+      max-width: 640px;
+      margin-bottom: clamp(36px, 5vw, 56px);
+    }
+
+    .venues-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(28px, 5vw, 72px);
+      border-top: 1px solid var(--hairline);
+      padding-top: clamp(28px, 4vw, 44px);
+    }
+
+    .venue-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .venue-time {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .venue-name {
+      font-family: var(--font-serif);
+      font-size: var(--text-heading);
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      color: var(--ink-primary);
+    }
+
+    .venue-detail {
+      font-size: var(--text-body);
+      color: var(--ink-muted);
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink-primary);
+      text-decoration: none;
+      border-bottom: 1px solid var(--hairline);
+      padding-bottom: 2px;
+      width: fit-content;
+      transition: color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+    }
+
+    .text-link:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .venues-cta {
+      margin-top: clamp(36px, 5vw, 52px);
+    }
+
+    @media (max-width: 760px) {
+      .venues-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+    }
+
+    /* =====================================================================
+       INDICE SEZIONI IN ARRIVO (LISTA EDITORIALE A FILETTI)
+       ===================================================================== */
+    .roadmap-head {
+      max-width: 640px;
+      margin-bottom: clamp(32px, 4.5vw, 48px);
+    }
+
+    .roadmap-list {
+      list-style: none;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .roadmap-item {
+      display: grid;
+      grid-template-columns: minmax(200px, 0.85fr) minmax(0, 1.4fr);
+      gap: 12px 48px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--hairline);
+      align-items: baseline;
+    }
+
+    .roadmap-item-title {
+      font-family: var(--font-sans);
+      font-size: var(--text-body);
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+
+    .roadmap-item-desc {
+      font-size: var(--text-body);
+      color: var(--ink-muted);
+      max-width: 60ch;
+    }
+
+    @media (max-width: 720px) {
+      .roadmap-item {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        padding: 20px 0;
+      }
+    }
+
+    /* =====================================================================
+       SEZIONE SAVE THE DATE (SPLIT ASIMMETRICO CON RITRATTO)
+       ===================================================================== */
+    .rsvp-split {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: clamp(32px, 6vw, 80px);
+      align-items: center;
+    }
+
+    .portrait-wrap {
+      overflow: hidden;
+      border-radius: 16px;
+      aspect-ratio: 3 / 4;
+      background-color: var(--bg-surface);
+    }
+
+    .portrait-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+    }
+
+    .rsvp-body p + p {
+      margin-top: 14px;
+    }
+
+    .rsvp-action {
+      margin-top: 28px;
+    }
+
+    @media (max-width: 820px) {
+      .rsvp-split {
+        grid-template-columns: 1fr;
+      }
+      .portrait-wrap {
+        max-width: 420px;
+      }
+    }
+
+    /* =====================================================================
+       FOOTER
+       ===================================================================== */
+    .site-footer {
+      background-color: var(--bg-deep);
+      color: var(--ink-inverse);
+      padding: 56px var(--gutter) max(48px, env(safe-area-inset-bottom));
+    }
+
+    .footer-inner {
+      max-width: var(--container);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 18px 36px;
+    }
+
+    .footer-names {
+      font-family: var(--font-serif);
+      font-size: var(--text-heading);
+      font-weight: 500;
+      line-height: 1;
+      color: var(--ink-inverse);
+    }
+
+    .footer-names .amp {
+      font-style: italic;
+      color: #F4DFC4;
+    }
+
+    .footer-meta {
+      font-size: var(--text-sm);
+      color: var(--ink-inverse-soft);
+      max-width: 48ch;
+    }
+
+    /* =====================================================================
+       RIVELAZIONE DELICATA ALLO SCROLL + REDUCED MOTION
+       ===================================================================== */
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 520ms var(--ease-out), transform 520ms var(--ease-out);
+    }
+
+    .js-ready .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+
+    .js-ready .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .js-ready .reveal {
+        opacity: 1;
+        transform: none;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a href="#top" class="brand-mark">Elena <span class="amp">&amp;</span> Gigi</a>
+    <nav class="site-nav" aria-label="Navigazione principale">
+      <a href="#il-giorno">Il giorno</a>
+      <a href="#in-arrivo" class="nav-hide-mobile">Cosa arriverà</a>
+      <a href="https://gigifumagalli.github.io/elena-e-gigi/" target="_blank" rel="noopener">Save the Date</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO FOTOGRAFICA A TUTTO SCHERMO -->
+    <section class="hero" aria-label="Benvenuti al matrimonio di Elena e Gigi">
+      <div class="hero-media">
+        <img src="hero.jpg" alt="Elena e Gigi al tramonto tra le montagne" width="1300" height="975" fetchpriority="high" />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title">Elena <span class="amp">&amp;</span> Gigi</h1>
+          <p class="hero-copy">
+            Lunedì 28 agosto 2028, Rocca Canavese e Barbania. Il sito del nostro matrimonio è in preparazione, torna presto a trovarci.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://gigifumagalli.github.io/elena-e-gigi/" target="_blank" rel="noopener">
+              Compila il Save the Date
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATO WORK IN PROGRESS + COUNTDOWN -->
+    <section class="section" aria-labelledby="wip-heading">
+      <div class="container wip-grid reveal">
+        <div>
+          <h2 id="wip-heading">Sito in costruzione, festa in preparazione</h2>
+          <p class="lead-copy">
+            Se sei arrivato qui dal nostro QR code, sei esattamente nel posto giusto. Stiamo ancora definendo tanti dettagli della giornata e aggiorneremo questa stessa pagina man mano che tutto prende forma.
+          </p>
+          <p class="wip-note">Work in progress · Salva questo indirizzo tra i preferiti.</p>
+        </div>
+
+        <div class="countdown-wrap" aria-label="Conto alla rovescia per il matrimonio">
+          <p class="countdown-caption">Mancano al 28 agosto 2028, ore 16:00</p>
+          <div class="countdown-grid" id="countdown">
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cdDays">---</span>
+              <span class="countdown-label">Giorni</span>
+            </div>
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cdHours">--</span>
+              <span class="countdown-label">Ore</span>
+            </div>
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cdMins">--</span>
+              <span class="countdown-label">Minuti</span>
+            </div>
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cdSecs">--</span>
+              <span class="countdown-label">Secondi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIME CERTEZZE: DATA E LUOGHI -->
+    <section class="section section-surface" id="il-giorno" aria-labelledby="venues-heading">
+      <div class="container reveal">
+        <div class="venues-header">
+          <h2 id="venues-heading">Le prime certezze del nostro giorno</h2>
+          <p class="lead-copy">
+            Gli orari definitivi e le indicazioni complete arriveranno più avanti, ma la data e i due luoghi che ci ospiteranno nel Canavese sono già fissati.
+          </p>
+        </div>
+
+        <div class="venues-grid">
+          <article class="venue-col">
+            <h3 class="venue-name">Chiesa di Rocca Canavese</h3>
+            <p class="venue-time">Cerimonia · ore 16:00</p>
+            <p class="venue-detail">
+              Rocca Canavese (TO). Ti consigliamo di arrivare con un quarto d'ora di anticipo per parcheggiare con calma.
+            </p>
+            <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Chiesa+Rocca+Canavese+TO" target="_blank" rel="noopener">
+              Apri su Google Maps
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </article>
+
+          <article class="venue-col">
+            <h3 class="venue-name">Cascina Margherita</h3>
+            <p class="venue-time">Ricevimento · indicativamente dalle 17:30</p>
+            <p class="venue-detail">
+              Barbania (TO), a circa dieci minuti d'auto dalla chiesa. Qui proseguiremo con aperitivo, cena e festa.
+            </p>
+            <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Cascina+Margherita+Barbania+TO" target="_blank" rel="noopener">
+              Apri su Google Maps
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </article>
+        </div>
+
+        <div class="venues-cta">
+          <button type="button" class="btn-solid" id="downloadIcsBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Salva la data in calendario
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- COSA TROVERAI PRESTO SU QUESTO SITO -->
+    <section class="section" id="in-arrivo" aria-labelledby="roadmap-heading">
+      <div class="container reveal">
+        <div class="roadmap-head">
+          <h2 id="roadmap-heading">Cosa troverai presto su questo sito</h2>
+          <p class="lead-copy">
+            Torna a visitare questa pagina nei prossimi mesi: aggiungeremo tutte le informazioni pratiche per goderti la giornata senza pensieri.
+          </p>
+        </div>
+
+        <ul class="roadmap-list">
+          <li class="roadmap-item">
+            <span class="roadmap-item-title">Programma della giornata</span>
+            <span class="roadmap-item-desc">Orari precisi dalla cerimonia fino ai balli serali, con tutti i momenti principali.</span>
+          </li>
+          <li class="roadmap-item">
+            <span class="roadmap-item-title">Come arrivare e parcheggi</span>
+            <span class="roadmap-item-desc">Indicazioni stradali, parcheggi vicini alla chiesa e alla cascina, e collegamenti da Torino.</span>
+          </li>
+          <li class="roadmap-item">
+            <span class="roadmap-item-title">Dove dormire nel Canavese</span>
+            <span class="roadmap-item-desc">Una selezione di agriturismi, B&amp;B e hotel comodi per chi arriva da lontano o preferisce fermarsi la notte.</span>
+          </li>
+          <li class="roadmap-item">
+            <span class="roadmap-item-title">Conferma definitiva e menu</span>
+            <span class="roadmap-item-desc">Lo spazio per la conferma finale della presenza, delle intolleranze alimentari e dei bambini.</span>
+          </li>
+          <li class="roadmap-item">
+            <span class="roadmap-item-title">Viaggio di nozze</span>
+            <span class="roadmap-item-desc">Un piccolo assaggio del viaggio che stiamo sognando insieme e le coordinate per chi vorrà contribuire.</span>
+          </li>
+          <li class="roadmap-item">
+            <span class="roadmap-item-title">Domande frequenti e consigli</span>
+            <span class="roadmap-item-desc">Dress code, consigli per scarpe e abbigliamento estivo, contatti utili e tutto ciò che serve sapere.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RICHIAMO AL SAVE THE DATE -->
+    <section class="section section-sage" aria-labelledby="rsvp-heading">
+      <div class="container rsvp-split reveal">
+        <div class="portrait-wrap">
+          <img src="coppia.jpg" alt="Elena e Gigi sorridenti tra le colline rosse" width="825" height="1100" loading="lazy" />
+        </div>
+
+        <div class="rsvp-body">
+          <h2 id="rsvp-heading">Non hai ancora compilato il Save the Date?</h2>
+          <p class="lead-copy">
+            Mentre prepariamo il sito completo, ci aiuteresti tantissimo lasciandoci una prima indicazione sulla tua presenza e su eventuali esigenze alimentari o spostamenti.
+          </p>
+          <p>
+            Basta un solo modulo per coppia o nucleo familiare, ci vogliono meno di due minuti.
+          </p>
+          <div class="rsvp-action">
+            <a class="btn-solid" href="https://gigifumagalli.github.io/elena-e-gigi/" target="_blank" rel="noopener">
+              Vai al modulo Save the Date
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-names">Elena <span class="amp">&amp;</span> Gigi</div>
+      <p class="footer-meta">
+        Lunedì 28 agosto 2028 · Rocca Canavese &amp; Barbania (TO). Sito in lavorazione, aggiornato mano a mano verso il grande giorno.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Header solido allo scroll
+    const siteHeader = document.getElementById('siteHeader');
+    function syncHeader() {
+      siteHeader.classList.toggle('scrolled', window.scrollY > 40);
+    }
+    window.addEventListener('scroll', syncHeader, { passive: true });
+    syncHeader();
+
+    // Conto alla rovescia verso lunedì 28 agosto 2028, ore 16:00 CEST (Europe/Rome)
+    const weddingTimestamp = new Date('2028-08-28T16:00:00+02:00').getTime();
+    const cdDays = document.getElementById('cdDays');
+    const cdHours = document.getElementById('cdHours');
+    const cdMins = document.getElementById('cdMins');
+    const cdSecs = document.getElementById('cdSecs');
+
+    function updateCountdown() {
+      const diff = Math.max(0, weddingTimestamp - Date.now());
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      cdDays.textContent = String(days);
+      cdHours.textContent = String(hours).padStart(2, '0');
+      cdMins.textContent = String(mins).padStart(2, '0');
+      cdSecs.textContent = String(secs).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Download file .ics per salvare la data in calendario
+    document.getElementById('downloadIcsBtn').addEventListener('click', () => {
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Elena e Gigi//Matrimonio 2028//IT',
+        'BEGIN:VEVENT',
+        'UID:elena-gigi-20280828@matrimonio',
+        'DTSTAMP:20261206T150000Z',
+        'DTSTART;TZID=Europe/Rome:20280828T160000',
+        'DTEND;TZID=Europe/Rome:20280829T010000',
+        'SUMMARY:Matrimonio Elena & Gigi',
+        'LOCATION:Chiesa di Rocca Canavese (TO) / Cascina Margherita, Barbania (TO)',
+        'DESCRIPTION:Cerimonia ore 16:00 presso la Chiesa di Rocca Canavese (TO). Festa e ricevimento indicativamente dalle 17:30 presso Cascina Margherita a Barbania (TO).',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Matrimonio-Elena-e-Gigi-28-Agosto-2028.ics';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    });
+
+    // Rivelazione morbida allo scroll (solo se consentito da prefers-reduced-motion)
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion && 'IntersectionObserver' in window) {
+      document.documentElement.classList.add('js-ready');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    }
+  </script>
+</body>
+</html>
